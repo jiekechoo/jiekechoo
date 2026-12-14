@@ -1,6 +1,6 @@
 # Hi, I'm Jieke Choo (褚建琪) 👋
 
-**Founder of [NereidAI](https://github.com/NereidAI) **  
+**Founder of [NereidAI](https://github.com/NereidAI)**  
 **EdgeX Foundry TSC Member · LF Edge Open Horizon Contributor · Intel Innovator**
 
 I build open-source infrastructure for private, cloud-edge AI and IoT—from
